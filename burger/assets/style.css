@@ -191,6 +191,11 @@ details{border-bottom:1px solid var(--line);padding:6px 0}summary{cursor:pointer
 input,select,textarea{background:var(--card);color:var(--ink)}
 option{background:var(--card);color:var(--ink)}
 a.btn.main{text-decoration:none}
+.after{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:56px var(--pad) 8px}
+.cue{position:absolute;left:50%;bottom:18px;translate:-50% 0;z-index:7;display:flex;flex-direction:column;align-items:center;gap:8px;font-weight:600;font-size:14px;white-space:nowrap;pointer-events:none;padding:10px 18px 4px;border-radius:99px;background:#000a;color:#fff}
+.cue i{width:12px;height:12px;border:solid currentColor;border-width:0 2.500px 2.500px 0;rotate:45deg;margin-bottom:8px;animation:cue 1.4s ease-in-out infinite}
+@keyframes cue{0%,100%{translate:0 -3px;opacity:.5}50%{translate:0 6px;opacity:1}}
+@media (max-width:700px),(max-aspect-ratio:1/1){.hero .hero-foot{bottom:104px}}
 :root{--dark:#120706;--ink:#fdf0e0;--paper:#180c0a;--card:#291614;--rose:#ff4d1c;--rose-d:#ff6a3d;--rose-l:#ffb238;--on:#1a0501;--leaf:#ffb238;--line:#fdf0e024;--bar:#120706f0;--picbg:#2b1a17;--footink:#fdf0e0;--heroname:#ff4d1c;--display:'Bricolage Grotesque',Manrope,sans-serif;--dw:800;--pad:clamp(18px,5vw,80px);--white:#fff}
 h1,h2,h3,.logo,.foot-name{letter-spacing:-.025em}
 .hero{background:radial-gradient(60% 55% at 50% 68%,#7a2108 0%,#2a0b05 55%,var(--dark) 100%)}

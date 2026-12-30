@@ -105,7 +105,8 @@ const HOME = {
     <div class="hero-side r"><img src="${img(S.hero.right)}" alt=""></div>
     <div class="hero-main"><img src="${img(S.hero.main)}" alt="${esc(S.hero.alt)}"></div>
     <div class="hero-foot"><p>${S.hero.claim}</p>
-      <div><a class="btn main" href="#/catalog">${W.choose}</a><a class="btn ghost" href="#/visit">${W.visit}</a></div></div>
+    </div>
+    <p class="cue"><span>Posúvajte nižšie</span><i></i></p>
   </section>`,
   rail: () => `
   <section class="rail">
@@ -114,7 +115,7 @@ const HOME = {
       ${PRODUCTS.filter(p => p.hit).map(card).join('')}
     </div>
   </section>`,
-  episode: () => Episode.html(),
+  episode: () => Episode.html() + `<div class="after"><a class="btn main" href="#/catalog">${W.choose}</a><a class="btn ghost" href="#/visit">${W.visit}</a></div>`,
   occ: () => `
   <section class="occ">
     <h2 class="rise">${S.occ.h}</h2>

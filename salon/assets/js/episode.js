@@ -10,7 +10,7 @@ const Episode = {
     return `<section class="episode elements" style="height:460vh"><div class="stage">
       ${this.parts.map(([el, img, c, h, p, id]) => `<article class="el" style="--c:${c}">
         <img src="assets/img/${img}.webp" alt="">
-        <p class="el-name">${el}</p><div class="el-text"><h2>${h}</h2><p>${p}</p><a class="btn" href="#/product/${id}">Vybrať</a></div></article>`).join('')}
+        <p class="el-name">${el}</p><div class="el-text"><h2>${h}</h2><p>${p}</p>${id === 'produkty' ? `<a class="btn" href="#/product/${id}">Vybrať</a>` : ''}</div></article>`).join('')}
       <p class="illu">Ilustračné fotografie</p></div></section>`;
   },
   run(el) {
